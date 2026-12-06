@@ -1,0 +1,12 @@
+{
+    "Global": {
+        "massEraseLog": {
+            "location": "scopes",
+            "fieldDefs": {
+                "type": "bool",
+                "default": true
+            }
+        }
+    }
+}
+

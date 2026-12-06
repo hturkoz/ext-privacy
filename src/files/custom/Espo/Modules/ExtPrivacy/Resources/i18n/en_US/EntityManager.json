@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "massEraseLog": "Log mass erase"
+    },
+    "tooltips": {
+        "massEraseLog": "Write an entry in the Erasure Log each time personal data is mass erased for this entity."
+    }
+}

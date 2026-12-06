@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "massEraseLog": "Journaliser l'effacement de masse"
+    },
+    "tooltips": {
+        "massEraseLog": "Écrit une entrée dans le journal d'effacement à chaque effacement de masse de données personnelles pour cette entité."
+    }
+}

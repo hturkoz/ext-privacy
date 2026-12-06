@@ -1,0 +1,5 @@
+{
+    "erasePersonalData": {
+        "implementationClassName": "Espo\\Modules\\ExtPrivacy\\Classes\\MassAction\\ErasePersonalData"
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "massActionList": [
+        "erasePersonalData"
+    ],
+    "checkAllResultMassActionList": [
+        "erasePersonalData"
+    ],
+    "massActionDefs": {
+        "erasePersonalData": {
+            "acl": "edit",
+            "handler": "ext-privacy:handlers/record/erase-mass-action",
+            "actionFunction": "actionErasePersonalData",
+            "initFunction": "initErasePersonalData",
+            "groupIndex": 0,
+            "iconClass": "fas fa-user-shield"
+        }
+    }
+}
+

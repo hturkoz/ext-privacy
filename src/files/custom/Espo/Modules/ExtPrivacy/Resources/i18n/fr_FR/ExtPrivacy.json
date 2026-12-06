@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Erase": "Effacer",
+        "Cancel": "Annuler",
+        "Recap": "{count} enregistrement(s), champs : {fields}",
+        "NoField": "Aucun champ sélectionné"
+    },
+    "messages": {
+        "irreversible": "Cette opération est irréversible.",
+        "confirmErase": "Effacer les données personnelles sélectionnées ? Cette action est irréversible.",
+        "erased": "{count} enregistrement(s) effacé(s).",
+        "queued": "Effacement mis en file d'attente. Vous serez notifié à la fin.",
+        "erasedPost": "Données personnelles effacées : {fields}."
+    }
+}

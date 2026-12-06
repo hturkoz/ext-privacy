@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Erase": "Erase",
+        "Cancel": "Cancel",
+        "Recap": "{count} record(s), fields: {fields}",
+        "NoField": "No field selected"
+    },
+    "messages": {
+        "irreversible": "This operation is irreversible.",
+        "confirmErase": "Erase the selected personal data? This cannot be undone.",
+        "erased": "{count} record(s) erased.",
+        "queued": "Erasure queued. You will be notified when it is done.",
+        "erasedPost": "Personal data erased: {fields}."
+    }
+}
