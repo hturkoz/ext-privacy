@@ -1,6 +1,6 @@
 {
-  "name": "espocrm-ext-ext-privacy",
-  "version": "0.0.1",
+  "name": "espocrm-ext-privacy",
+  "version": "1.0.0",
   "description": "",
   "scripts": {
     "sa": "vendor/bin/phpstan",
