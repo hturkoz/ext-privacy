@@ -44,6 +44,9 @@ use Throwable;
 
 class ErasePersonalData implements MassAction
 {
+    /** Role permission (massErasePermission) added by this extension. */
+    private const PERMISSION_MASS_ERASE = 'massErase';
+
     public function __construct(
         private QueryBuilder $queryBuilder,
         private EntityManager $entityManager,
@@ -65,6 +68,10 @@ class ErasePersonalData implements MassAction
 
         if ($this->acl->getPermissionLevel(Acl\Permission::DATA_PRIVACY) === Acl\Table::LEVEL_NO) {
             throw new Forbidden('No Data Privacy permission.');
+        }
+
+        if ($this->acl->getPermissionLevel(self::PERMISSION_MASS_ERASE) === Acl\Table::LEVEL_NO) {
+            throw new Forbidden('No Mass Erase permission.');
         }
 
         $rawFieldList = $data->getRaw()->fieldList ?? [];

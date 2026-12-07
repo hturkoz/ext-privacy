@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "massErasePermission": "Permission d'effacement de masse"
+    },
+    "tooltips": {
+        "massErasePermission": "Permet d'effacer les données personnelles de plusieurs enregistrements à la fois depuis la vue liste. La permission Data Privacy est également requise."
+    }
+}

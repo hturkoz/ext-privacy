@@ -38,11 +38,13 @@ export default class EraseMassActionHandler extends ActionHandler {
      */
     initErasePersonalData() {
         const view = this.view;
+        const acl = view.getAcl();
 
         if (
             !view.entityType ||
             !view.collection ||
-            view.getAcl().getPermissionLevel('dataPrivacy') === 'no' ||
+            acl.getPermissionLevel('dataPrivacy') === 'no' ||
+            acl.getPermissionLevel('massErase') === 'no' ||
             this.getFieldList().length === 0
         ) {
             view.removeMassAction('erasePersonalData');

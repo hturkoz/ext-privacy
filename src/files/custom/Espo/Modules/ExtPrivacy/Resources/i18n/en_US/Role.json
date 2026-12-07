@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "massErasePermission": "Mass Erase Permission"
+    },
+    "tooltips": {
+        "massErasePermission": "Allows to erase personal data of many records at once from the list view. The Data Privacy permission is also required."
+    }
+}

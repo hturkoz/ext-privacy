@@ -1,0 +1,7 @@
+{
+    "recordViews": {
+        "detail": "ext-privacy:views/role/record/detail",
+        "edit": "ext-privacy:views/role/record/edit",
+        "editQuick": "ext-privacy:views/role/record/edit"
+    }
+}

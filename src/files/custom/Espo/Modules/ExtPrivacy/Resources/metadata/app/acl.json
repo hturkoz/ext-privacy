@@ -1,0 +1,12 @@
+{
+    "valuePermissionList": [
+        "__APPEND__",
+        "massErasePermission"
+    ],
+    "valuePermissionHighestLevels": {
+        "massErasePermission": "yes"
+    },
+    "permissionsStrictDefaults": {
+        "massErasePermission": "no"
+    }
+}
